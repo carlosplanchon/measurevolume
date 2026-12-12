@@ -7,7 +7,7 @@ was observable in one snapshot and is gone in the next.
 [![CI](https://github.com/carlosplanchon/measurevolume/actions/workflows/ci.yml/badge.svg)](https://github.com/carlosplanchon/measurevolume/actions/workflows/ci.yml)
 [![Python versions](https://img.shields.io/badge/python-3.10%2B-blue.svg)](https://github.com/carlosplanchon/measurevolume/blob/master/pyproject.toml)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](https://opensource.org/licenses/MIT)
-[![DeepWiki](https://deepwiki.com/badge.svg)](https://deepwiki.com/carlosplanchon/measurevolume)
+[![DeepWiki](https://img.shields.io/badge/Ask-DeepWiki-0394de.svg?labelColor=1e1b1b)](https://deepwiki.com/carlosplanchon/measurevolume)
 
 ![Window-normalized depletion comparison](figures/banded_comparison.png)
 
