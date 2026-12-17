@@ -5,7 +5,7 @@ snapshots, by measuring **visible depth depletion**: resting liquidity that
 was observable in one snapshot and is gone in the next.
 
 [![CI](https://github.com/carlosplanchon/measurevolume/actions/workflows/ci.yml/badge.svg)](https://github.com/carlosplanchon/measurevolume/actions/workflows/ci.yml)
-[![Python versions](https://img.shields.io/badge/python-3.10%2B-blue.svg)](https://github.com/carlosplanchon/measurevolume/blob/master/pyproject.toml)
+[![Python versions](https://img.shields.io/badge/python-3.11%2B-blue.svg)](https://github.com/carlosplanchon/measurevolume/blob/master/pyproject.toml)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](https://opensource.org/licenses/MIT)
 [![DeepWiki](https://img.shields.io/badge/Ask-DeepWiki-0394de.svg?labelColor=1e1b1b)](https://deepwiki.com/carlosplanchon/measurevolume)
 
@@ -147,7 +147,7 @@ That is what the tape contrast under *future work* is for.
 
 ## Usage
 
-Python ≥ 3.10, no runtime dependencies (matplotlib only for figures):
+Python ≥ 3.11, no runtime dependencies (matplotlib only for figures):
 
 ```sh
 uv pip install -e ".[plot]"     # or: pip install -e ".[plot]"
